@@ -1,0 +1,78 @@
+{
+  "app": {
+    "title": "Système de Gestion des Produits",
+    "subtitle": "Gérez vos produits efficacement"
+  },
+  "nav": {
+    "dashboard": "Tableau de Bord",
+    "products": "Produits",
+    "logout": "Déconnexion",
+    "language": "Langue"
+  },
+  "auth": {
+    "login": "Connexion",
+    "register": "Inscription",
+    "email": "Email",
+    "password": "Mot de passe",
+    "name": "Nom Complet",
+    "confirmPassword": "Confirmer le Mot de passe",
+    "loginButton": "Se Connecter",
+    "registerButton": "Créer un Compte",
+    "noAccount": "Vous n'avez pas de compte?",
+    "haveAccount": "Vous avez déjà un compte?",
+    "loginLink": "Connectez-vous ici",
+    "registerLink": "Inscrivez-vous ici",
+    "loginSuccess": "Connecté avec succès",
+    "registerSuccess": "Compte créé avec succès",
+    "loginError": "Email ou mot de passe invalide",
+    "registerError": "L'inscription a échoué",
+    "emailRequired": "L'email est requis",
+    "passwordRequired": "Le mot de passe est requis",
+    "invalidEmail": "Adresse email invalide",
+    "shortPassword": "Le mot de passe doit contenir au moins 6 caractères"
+  },
+  "products": {
+    "title": "Produits",
+    "createNew": "Créer un Nouveau Produit",
+    "search": "Rechercher des produits...",
+    "name": "Nom du Produit",
+    "description": "Description",
+    "price": "Prix",
+    "stock": "Stock",
+    "category": "Catégorie",
+    "actions": "Actions",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "view": "Voir",
+    "create": "Créer un Produit",
+    "update": "Mettre à Jour le Produit",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "noProducts": "Aucun produit trouvé",
+    "createSuccess": "Produit créé avec succès",
+    "updateSuccess": "Produit mis à jour avec succès",
+    "deleteSuccess": "Produit supprimé avec succès",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer ce produit?",
+    "error": "Une erreur s'est produite",
+    "loading": "Chargement..."
+  },
+  "dashboard": {
+    "title": "Tableau de Bord",
+    "welcome": "Bienvenue",
+    "myProducts": "Mes Produits",
+    "totalProducts": "Nombre Total de Produits",
+    "recentActivity": "Activité Récente"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "success": "Succès",
+    "warning": "Avertissement",
+    "info": "Information",
+    "close": "Fermer",
+    "submit": "Soumettre",
+    "back": "Retour",
+    "home": "Accueil",
+    "logout": "Déconnexion"
+  }
+}

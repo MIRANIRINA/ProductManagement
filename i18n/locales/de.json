@@ -1,0 +1,78 @@
+{
+  "app": {
+    "title": "Produktmanagementsystem",
+    "subtitle": "Verwalten Sie Ihre Produkte effizient"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "products": "Produkte",
+    "logout": "Abmelden",
+    "language": "Sprache"
+  },
+  "auth": {
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "name": "Vollständiger Name",
+    "confirmPassword": "Passwort bestätigen",
+    "loginButton": "Anmelden",
+    "registerButton": "Konto erstellen",
+    "noAccount": "Sie haben kein Konto?",
+    "haveAccount": "Sie haben bereits ein Konto?",
+    "loginLink": "Hier anmelden",
+    "registerLink": "Hier registrieren",
+    "loginSuccess": "Erfolgreich angemeldet",
+    "registerSuccess": "Konto erfolgreich erstellt",
+    "loginError": "Ungültige E-Mail oder Passwort",
+    "registerError": "Registrierung fehlgeschlagen",
+    "emailRequired": "E-Mail ist erforderlich",
+    "passwordRequired": "Passwort ist erforderlich",
+    "invalidEmail": "Ungültige E-Mail-Adresse",
+    "shortPassword": "Das Passwort muss mindestens 6 Zeichen lang sein"
+  },
+  "products": {
+    "title": "Produkte",
+    "createNew": "Neues Produkt erstellen",
+    "search": "Produkte durchsuchen...",
+    "name": "Produktname",
+    "description": "Beschreibung",
+    "price": "Preis",
+    "stock": "Bestand",
+    "category": "Kategorie",
+    "actions": "Aktionen",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "view": "Ansicht",
+    "create": "Produkt erstellen",
+    "update": "Produkt aktualisieren",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "noProducts": "Keine Produkte gefunden",
+    "createSuccess": "Produkt erfolgreich erstellt",
+    "updateSuccess": "Produkt erfolgreich aktualisiert",
+    "deleteSuccess": "Produkt erfolgreich gelöscht",
+    "deleteConfirm": "Sind Sie sicher, dass Sie dieses Produkt löschen möchten?",
+    "error": "Ein Fehler ist aufgetreten",
+    "loading": "Wird geladen..."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Willkommen",
+    "myProducts": "Meine Produkte",
+    "totalProducts": "Gesamtanzahl der Produkte",
+    "recentActivity": "Letzte Aktivität"
+  },
+  "common": {
+    "loading": "Wird geladen...",
+    "error": "Ein Fehler ist aufgetreten",
+    "success": "Erfolg",
+    "warning": "Warnung",
+    "info": "Information",
+    "close": "Schließen",
+    "submit": "Absenden",
+    "back": "Zurück",
+    "home": "Startseite",
+    "logout": "Abmelden"
+  }
+}
